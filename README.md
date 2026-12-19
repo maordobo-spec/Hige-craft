@@ -24,3 +24,9 @@ Build the mod jar with:
 ```bash
 ./gradlew build
 ```
+
+## Hige Craft texture style
+
+The mod includes an original, Hytale-inspired visual resource pack for common Minecraft blocks and items.
+It does not redistribute proprietary Hytale game files. Additions and replacements use newly generated
+fantasy-art textures, while uncovered assets fall back to the standard Minecraft textures.
