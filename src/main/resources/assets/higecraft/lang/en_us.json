@@ -1,0 +1,13 @@
+{
+  "itemGroup.higecraft": "Hige Craft Tab",
+  "block.higecraft.example_block": "Example Block",
+  "item.higecraft.example_item": "Example Item",
+
+  "higecraft.configuration.title": "Hige Craft Configs",
+  "higecraft.configuration.section.higecraft.common.toml": "Hige Craft Configs",
+  "higecraft.configuration.section.higecraft.common.toml.title": "Hige Craft Configs",
+  "higecraft.configuration.items": "Item List",
+  "higecraft.configuration.logDirtBlock": "Log Dirt Block",
+  "higecraft.configuration.magicNumberIntroduction": "Magic Number Text",
+  "higecraft.configuration.magicNumber": "Magic Number"
+}
