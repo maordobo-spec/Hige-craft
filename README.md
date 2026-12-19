@@ -25,6 +25,8 @@ Build the mod jar with:
 ./gradlew build
 ```
 
+The built mod jar is available in `build/libs/higecraft-1.0.0.jar`.
+
 ## Hige Craft texture style
 
 The mod includes an original, Hytale-inspired visual resource pack for common Minecraft blocks and items.
